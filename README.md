@@ -68,15 +68,12 @@ Minecraft Development · SEO · Social Media · Automation
 | Python Lab | Programming experiments |
 | Creative Studio | Visual design and editing |
 
-## ◈ GITHUB ANALYTICS
+## 📊 GITHUB ANALYTICS
 
-<div align="center">
+\<p align="center">   \<img src="[https://github-stats-extended.vercel.app/api?username=babatilu588&show_icons=true&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api?username=babatilu588\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="48%" />   \<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=babatilu588&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=babatilu588\&layout=compact\&theme=tokyonight\&hide_border=true)" width="48%" /> \</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=babatilu588&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090516&title_color=A855F7&icon_color=06D6F0&text_color=FFFFFF" width="95%"/>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=babatilu588&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=babatilu588\&theme=tokyonight\&hide_border=true)" width="70%" /> \</p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=babatilu588&layout=compact&theme=tokyonight&hide_border=true&bg_color=090516&title_color=A855F7&text_color=FFFFFF"/>
-
-</div>
 
 ## ◈ CURRENTLY EXPLORING
 
