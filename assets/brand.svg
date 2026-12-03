@@ -1,47 +1,86 @@
----
+<svg width="1000" height="300" viewBox="0 0 1000 300"
+     fill="none" xmlns="http://www.w3.org/2000/svg">
 
-## ◈ PROJECT SHOWCASE
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="300">
+    <stop stop-color="#080612"/>
+    <stop offset="0.5" stop-color="#241044"/>
+    <stop offset="1" stop-color="#063D55"/>
+  </linearGradient>
 
-<table>
-<tr>
-<td width="50%">
+  <linearGradient id="neon" x1="200" y1="100" x2="800" y2="200">
+    <stop stop-color="#A855F7"/>
+    <stop offset="1" stop-color="#06D6F0"/>
+  </linearGradient>
 
-### 🎮 Minecraft Systems
-Custom SMP environments, plugins,
-gameplay mechanics and boss systems.
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
 
-**Status:** Developing
+<rect width="1000" height="300" rx="18" fill="url(#bg)"/>
 
-</td>
-<td width="50%">
+<path d="M0 220 L1000 220" stroke="#8B5CF6" opacity=".15"/>
+<path d="M0 250 L1000 250" stroke="#06D6F0" opacity=".12"/>
 
-### 🌐 Digital Portfolio
-Creative web experiences,
-modern interfaces and 3D-inspired design.
+<circle cx="120" cy="80" r="65"
+        stroke="#A855F7" opacity=".2"/>
+<circle cx="120" cy="80" r="45"
+        stroke="#06D6F0" opacity=".3"/>
 
-**Status:** Developing
+<circle cx="870" cy="220" r="90"
+        stroke="#06D6F0" opacity=".2"/>
 
-</td>
-</tr>
+<circle cx="870" cy="220" r="60"
+        stroke="#A855F7" opacity=".3"/>
 
-<tr>
-<td width="50%">
+<circle cx="120" cy="80" r="5" fill="#06D6F0">
+  <animate attributeName="opacity"
+           values=".2;1;.2" dur="3s"
+           repeatCount="indefinite"/>
+</circle>
 
-### 🐍 Python Experiments
-Programming experiments,
-automation and small applications.
+<circle cx="870" cy="220" r="5" fill="#A855F7">
+  <animate attributeName="opacity"
+           values="1;.2;1" dur="4s"
+           repeatCount="indefinite"/>
+</circle>
 
-**Status:** Learning
+<text x="500" y="125"
+      text-anchor="middle"
+      fill="white"
+      font-family="Arial"
+      font-size="68"
+      font-weight="bold"
+      letter-spacing="5">
+  BΛBATILU
+</text>
 
-</td>
-<td width="50%">
+<text x="500" y="165"
+      text-anchor="middle"
+      fill="url(#neon)"
+      font-family="Arial"
+      font-size="17"
+      letter-spacing="6">
+  DIGITAL CREATIVE LAB
+</text>
 
-### 🎨 Creative Design
-Visual identity, graphics,
-video editing and digital creativity.
+<path d="M350 190 H650"
+      stroke="url(#neon)"
+      stroke-width="2"
+      filter="url(#glow)"/>
 
-**Status:** Exploring
+<text x="500" y="225"
+      text-anchor="middle"
+      fill="#B9B5CC"
+      font-family="Arial"
+      font-size="13"
+      letter-spacing="3">
+  THINK • DESIGN • BUILD • EXPERIMENT
+</text>
 
-</td>
-</tr>
-</table>
+</svg>
