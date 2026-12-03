@@ -1,1 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="420"
+     viewBox="0 0 1000 420">
 
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#080516"/>
+    <stop offset="0.5" stop-color="#211044"/>
+    <stop offset="1" stop-color="#061D36"/>
+  </linearGradient>
+
+  <linearGradient id="crystal" x2="1" y2="1">
+    <stop stop-color="#D8B4FE"/>
+    <stop offset="0.5" stop-color="#9333EA"/>
+    <stop offset="1" stop-color="#06D6F0"/>
+  </linearGradient>
+
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="8" result="b"/>
+    <feMerge>
+      <feMergeNode in="b"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+
+<rect width="1000" height="420" rx="25" fill="url(#bg)"/>
+
+<!-- Background stars -->
+<g fill="#FFFFFF">
+  <circle cx="100" cy="80" r="2"/>
+  <circle cx="240" cy="160" r="2"/>
+  <circle cx="800" cy="70" r="2"/>
+  <circle cx="900" cy="300" r="2"/>
+  <circle cx="700" cy="350" r="2"/>
+  <circle cx="150" cy="320" r="2"/>
+</g>
+
+<!-- Orbital rings -->
+<ellipse cx="500" cy="210" rx="300" ry="90"
+         stroke="#A855F7" opacity=".5"
+         fill="none" transform="rotate(-20 500 210)"/>
+
+<ellipse cx="500" cy="210" rx="260" ry="120"
+         stroke="#06D6F0" opacity=".4"
+         fill="none" transform="rotate(25 500 210)"/>
+
+<!-- Central crystal -->
+<g filter="url(#glow)">
+  <path d="M500 65 L590 165 L500 345 L410 165 Z"
+        fill="url(#crystal)" opacity=".9"/>
+
+  <path d="M500 65 L500 345 L410 165 Z"
+        fill="#A855F7" opacity=".55"/>
+
+  <path d="M500 65 L590 165 L500 165 Z"
+        fill="#FFFFFF" opacity=".3"/>
+
+  <path d="M410 165 L590 165 L500 345 Z"
+        fill="#06D6F0" opacity=".25"/>
+</g>
+
+<!-- Floating crystals -->
+<path d="M220 150 L245 190 L220 235 L195 190 Z"
+      fill="#A855F7" opacity=".7"/>
+
+<path d="M780 180 L805 220 L780 265 L755 220 Z"
+      fill="#06D6F0" opacity=".7"/>
+
+<!-- Branding -->
+<text x="500" y="390"
+      fill="#FFFFFF"
+      font-family="Arial"
+      font-size="17"
+      text-anchor="middle"
+      letter-spacing="5">
+DIGITAL CREATIVE UNIVERSE
+</text>
+
+</svg>
