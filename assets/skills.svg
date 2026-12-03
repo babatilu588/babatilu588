@@ -1,1 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="480" viewBox="0 0 1000 480">
 
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#080516"/>
+    <stop offset="100%" stop-color="#102C46"/>
+  </linearGradient>
+
+  <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#D8B4FE"/>
+    <stop offset="100%" stop-color="#9333EA"/>
+  </linearGradient>
+
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#67E8F9"/>
+    <stop offset="100%" stop-color="#0891B2"/>
+  </linearGradient>
+</defs>
+
+<rect width="1000" height="480" rx="24" fill="url(#background)"/>
+
+<!-- Background network -->
+<g stroke="#8B5CF6" opacity="0.25" stroke-width="2">
+  <path d="M500 110 L250 205"/>
+  <path d="M500 110 L750 205"/>
+  <path d="M250 205 L180 355"/>
+  <path d="M250 205 L420 355"/>
+  <path d="M750 205 L580 355"/>
+  <path d="M750 205 L820 355"/>
+  <path d="M420 355 L580 355"/>
+</g>
+
+<!-- Central node -->
+<circle cx="500" cy="110" r="65"
+        fill="#9333EA" opacity="0.18"/>
+<circle cx="500" cy="110" r="48"
+        stroke="#A855F7" stroke-width="2" fill="none"/>
+
+<text x="500" y="105" text-anchor="middle"
+      fill="#FFFFFF" font-size="19"
+      font-family="Arial" font-weight="bold">CREATIVE</text>
+<text x="500" y="130" text-anchor="middle"
+      fill="#67E8F9" font-size="
