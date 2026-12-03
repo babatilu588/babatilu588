@@ -1,57 +1,93 @@
-\<svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" width="1000" height="420" viewBox="0 0 1000 420">
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="420" viewBox="0 0 1000 420">
 
-\<defs>
-&#x20; \<linearGradient id="bg" x2="1" y2="1">
-&#x20;   \<stop stop-color="#080516"/>
-&#x20;   \<stop offset="1" stop-color="#102C46"/>
-&#x20; \</linearGradient>
-&#x20; \<linearGradient id="glass" x2="1" y2="1">
-&#x20;   \<stop stop-color="#A855F7" stop-opacity=".65"/>
-&#x20;   \<stop offset="1" stop-color="#06D6F0" stop-opacity=".18"/>
-&#x20; \</linearGradient>
-&#x20; \<filter id="glow">
-&#x20;   \<feGaussianBlur stdDeviation="5" result="b"/>
-&#x20;   \<feMerge>
-&#x20;     \<feMergeNode in="b"/>
-&#x20;     \<feMergeNode in="SourceGraphic"/>
-&#x20;   \</feMerge>
-&#x20; \</filter>
-\</defs>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#090516"/>
+    <stop offset="100%" stop-color="#102C46"/>
+  </linearGradient>
 
-\<rect width="1000" height="420" rx="24" fill="url(#bg)"/>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#A855F7" stop-opacity="0.8"/>
+    <stop offset="100%" stop-color="#06D6F0" stop-opacity="0.2"/>
+  </linearGradient>
+</defs>
 
-\<g opacity=".3" stroke="#8B5CF6">
-&#x20; \<path d="M0 320 L1000 320"/>
-&#x20; \<path d="M0 350 L1000 350"/>
-&#x20; \<path d="M0 380 L1000 380"/>
-&#x20; \<path d="M100 0 L100 420"/>
-&#x20; \<path d="M900 0 L900 420"/>
-\</g>
+<rect width="1000" height="420" rx="24" fill="url(#bg)"/>
 
-\<!-- Project Card 1 -->
+<!-- Background -->
+<g stroke="#8B5CF6" opacity="0.2">
+  <path d="M0 320 H1000"/>
+  <path d="M0 350 H1000"/>
+  <path d="M100 0 V420"/>
+  <path d="M900 0 V420"/>
+</g>
 
-\<g filter="url(#glow)">
-&#x20; \<rect x="95" y="95" width="240" height="220" rx="18"
-&#x20;       fill="url(#glass)" stroke="#A855F7"/>
-&#x20; \<rect x="125" y="130" width="180" height="90" rx="10"
-&#x20;       fill="#170D30" stroke="#A855F7"/>
-&#x20; \<circle cx="145" cy="150" r="5" fill="#06D6F0"/>
-&#x20; \<path d="M150 185 L195 155 L240 185 L195 205 Z"
-&#x20;       fill="#9333EA"/>
-&#x20; \<text x="215" y="260" fill="white" font-size="21"
-&#x20;       text-anchor="middle" font-family="Arial">MINECRAFT\</text>
-&#x20; \<text x="215" y="285" fill="#06D6F0" font-size="12"
-&#x20;       text-anchor="middle" font-family="Arial">SERVER SYSTEMS\</text>
-\</g>
+<!-- Card 1 -->
+<g>
+  <rect x="95" y="95" width="240" height="220" rx="18"
+        fill="url(#glass)" stroke="#A855F7" stroke-width="2"/>
 
-\<!-- Project Card 2 -->
+  <rect x="125" y="130" width="180" height="90" rx="10"
+        fill="#170D30" stroke="#A855F7"/>
 
-\<g filter="url(#glow)">   \<rect x="380" y="70" width="240" height="245" rx="18"         fill="url(#glass)" stroke="#06D6F0"/>   \<rect x="410" y="110" width="180" height="100" rx="10"         fill="#09182B" stroke="#06D6F0"/>   \<path d="M440 180 L475 135 L520 180 L560 140"         stroke="#06D6F0" stroke-width="4" fill="none"/>   \<text x="500" y="260" fill="white" font-size="21"         text-anchor="middle" font-family="Arial">WEB DESIGN\</text>   \<text x="500" y="285" fill="#06D6F0" font-size="12"         text-anchor="middle" font-family="Arial">DIGITAL EXPERIENCES\</text> \</g>
+  <path d="M150 185 L195 155 L240 185 L195 205 Z"
+        fill="#9333EA"/>
 
-\<!-- Project Card 3 -->
+  <text x="215" y="260" fill="#FFFFFF"
+        font-size="20" text-anchor="middle"
+        font-family="Arial">MINECRAFT</text>
 
-\<g filter="url(#glow)">   \<rect x="665" y="95" width="240" height="220" rx="18"         fill="url(#glass)" stroke="#A855F7"/>   \<rect x="695" y="130" width="180" height="90" rx="10"         fill="#170D30" stroke="#A855F7"/>   \<text x="785" y="185" fill="#06D6F0"         font-size="40" text-anchor="middle"         font-family="Arial">Py\</text>   \<text x="785" y="260" fill="white" font-size="21"         text-anchor="middle" font-family="Arial">PYTHON LAB\</text>   \<text x="785" y="285" fill="#06D6F0" font-size="12"         text-anchor="middle" font-family="Arial">CODE & EXPERIMENTS\</text> \</g>
+  <text x="215" y="285" fill="#06D6F0"
+        font-size="12" text-anchor="middle"
+        font-family="Arial">SERVER SYSTEMS</text>
+</g>
 
-\<text x="500" y="385" fill="white" font-size="16"    text-anchor="middle" letter-spacing="5"    font-family="Arial">SELECTED CREATIVE DIMENSIONS\</text>
+<!-- Card 2 -->
+<g>
+  <rect x="380" y="70" width="240" height="245" rx="18"
+        fill="url(#glass)" stroke="#06D6F0" stroke-width="2"/>
 
-\</svg>
+  <rect x="410" y="110" width="180" height="100" rx="10"
+        fill="#09182B" stroke="#06D6F0"/>
+
+  <path d="M440 180 L475 135 L520 180 L560 140"
+        stroke="#06D6F0" stroke-width="4" fill="none"/>
+
+  <text x="500" y="260" fill="#FFFFFF"
+        font-size="21" text-anchor="middle"
+        font-family="Arial">WEB DESIGN</text>
+
+  <text x="500" y="285" fill="#06D6F0"
+        font-size="12" text-anchor="middle"
+        font-family="Arial">DIGITAL EXPERIENCES</text>
+</g>
+
+<!-- Card 3 -->
+<g>
+  <rect x="665" y="95" width="240" height="220" rx="18"
+        fill="url(#glass)" stroke="#A855F7" stroke-width="2"/>
+
+  <rect x="695" y="130" width="180" height="90" rx="10"
+        fill="#170D30" stroke="#A855F7"/>
+
+  <text x="785" y="185" fill="#06D6F0"
+        font-size="40" text-anchor="middle"
+        font-family="Arial">Py</text>
+
+  <text x="785" y="260" fill="#FFFFFF"
+        font-size="21" text-anchor="middle"
+        font-family="Arial">PYTHON LAB</text>
+
+  <text x="785" y="285" fill="#06D6F0"
+        font-size="12" text-anchor="middle"
+        font-family="Arial">CODE &amp; EXPERIMENTS</text>
+</g>
+
+<text x="500" y="385" fill="#FFFFFF"
+      font-size="16" text-anchor="middle"
+      letter-spacing="5" font-family="Arial">
+SELECTED CREATIVE DIMENSIONS
+</text>
+
+</svg>
