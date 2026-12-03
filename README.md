@@ -75,7 +75,9 @@ Minecraft Development · SEO · Social Media · Automation
 </p>
 
 \<p align="center">  
-\<a href="[https://gitshine.com/stats/babatilu588](https://gitshine.com/stats/babatilu588)">     \<img src="[https://gitshine.com/card/babatilu588?theme=night](https://gitshine.com/card/babatilu588?theme=night)" width="100%" alt="GitHub Contributions and Streak" />  
+\<a href="[https://gitshine.com/stats/babatilu588](https://gitshine.com/stats/babatilu588)">   
+\<img src="[https://gitshine.com/card/babatilu588?theme=night](https://gitshine.com/card/babatilu588?theme=night)" width="100%" alt="GitHub Contributions and Streak"
+/>  
 \</a> 
 \</p>
 
