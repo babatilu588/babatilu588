@@ -1,1 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
 
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#080516"/>
+    <stop offset="1" stop-color="#102C46"/>
+  </linearGradient>
+  <linearGradient id="glass" x2="1" y2="1">
+    <stop stop-color="#A855F7" stop-opacity=".65"/>
+    <stop offset="1" stop-color="#06D6F0" stop-opacity=".18"/>
+  </linearGradient>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge>
+      <feMergeNode in="b"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+
+<rect width="1000" height="420" rx="24" fill="url(#bg)"/>
+
+<g opacity=".3" stroke="#8B5CF6">
+  <path d="M0 320 L1000 320
