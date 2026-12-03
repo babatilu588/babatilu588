@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:581C87,100:06B6D4&height=220&section=header&text=BABATILU&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CREATIVE%20DEVELOPER%20%7C%20DIGITAL%20CREATOR&descAlignY=58&descSize=15" width="100%"/>
+<div align="center">
+  <img src="./assets/brand.svg" width="100%"/>
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Creative+Developer;Web+Designer+%26+Digital+Creator;Python+Explorer;Building+Ideas+Into+Reality" />
 
