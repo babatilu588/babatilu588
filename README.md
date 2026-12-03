@@ -1,7 +1,7 @@
 <div align="center">
 
 <div align="center">
-  <img src="./assets/brand.svg" width="100%"/>
+  <img src="./assets/brand.svg" width="100%" alt="Babatilu Digital Creative Lab"/>
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Creative+Developer;Web+Designer+%26+Digital+Creator;Python+Explorer;Building+Ideas+Into+Reality" />
