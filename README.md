@@ -74,12 +74,13 @@ Minecraft Development · SEO · Social Media · Automation
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=babatilu588&theme=tokyonight" width="95%" />
 </p>
 
-\<p align="center">  
-\<a href="[https://gitshine.com/stats/babatilu588](https://gitshine.com/stats/babatilu588)">   
-\<img src="[https://gitshine.com/card/babatilu588?theme=night](https://gitshine.com/card/babatilu588?theme=night)" width="100%" alt="GitHub Contributions and Streak"
-/>  
-\</a> 
-\</p>
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=babatilu588&show_icons=true&theme=tokyonight&hide_border=true"
+    width="85%"
+    alt="GitHub Statistics"
+  />
+</p>
 
 
 <p align="center">
