@@ -1,104 +1,99 @@
 <div align="center">
 
-<div align="center">
-  <img src="./assets/brand.svg" width="100%" alt="Babatilu Digital Creative Lab"/>
-</div>
+<img src="./assets/brand.svg" width="100%" alt="Babatilu Digital Creative Lab"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Creative+Developer;Web+Designer+%26+Digital+Creator;Python+Explorer;Building+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=06D6F0&center=true&vCenter=true&width=600&lines=Creative+Developer;Web+Designer;Digital+Creator;Building+Ideas+Into+Reality"/>
 
 <br/>
 
-### ✦ THINK. DESIGN. BUILD. EXPERIMENT. ✦
+**THINK · DESIGN · BUILD · EXPERIMENT**
 
 </div>
 
 ---
 
+## ◈ THE UNIVERSE
+
+<div align="center">
+
+<img src="./assets/universe.svg" width="100%" alt="Digital Universe"/>
+
+</div>
+
 ## ◈ ABOUT ME
 
-Hey! I'm **Babatilu**.
+Hey! I'm **Babatilu** — a creative developer and digital creator.
 
-A creative mind interested in technology, design,
-programming and building digital experiences.
+I enjoy combining technology, programming and design to build interesting digital experiences.
 
-I enjoy exploring new technologies, experimenting
-with ideas and turning concepts into real projects.
+- Exploring web development.
+- Learning Python programming.
+- Creating modern web interfaces.
+- Developing Minecraft server systems.
+- Experimenting with creative designs.
+- Exploring automation and technology.
 
-- ◈ Exploring Web Development
-- ◈ Learning Python Programming
-- ◈ Interested in UI/UX & Creative Design
-- ◈ Building Minecraft Server Systems
-- ◈ Creating Digital Experiences
-- ◈ Always experimenting with something new
+## ◈ TECHNOLOGY CONSTELLATION
 
----
+<div align="center">
 
-## ◈ MY CREATIVE TOOLKIT
+<img src="./assets/skills.svg" width="100%" alt="Technology Constellation"/>
 
-### DEVELOPMENT
+</div>
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### Development
 
-### CREATIVE TOOLS
+HTML · CSS · Python · JavaScript (learning)
 
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+### Creative Tools
 
-### OTHER INTERESTS
+Photoshop · Premiere Pro · Web Design
 
-`UI/UX Design` `SEO` `Minecraft Development`
-`Social Media` `Digital Creativity`
+### Other Interests
 
----
+Minecraft Development · SEO · Social Media · Automation
 
-## ◈ WHAT I BUILD
+## ◈ PROJECT DIMENSIONS
 
-| FIELD | FOCUS |
+<div align="center">
+
+<img src="./assets/projects.svg" width="100%" alt="Project Showcase"/>
+
+</div>
+
+| Project | Description |
 |---|---|
-| Web Development | Modern websites |
-| Creative Design | Visual experiences |
-| Python | Programming experiments |
-| Minecraft | Custom server systems |
-| Digital Media | Content and editing |
-| UI/UX | User experiences |
-
----
+| Minecraft SMP | Custom server systems and gameplay |
+| Digital Portfolio | Creative web experiences |
+| Python Lab | Programming experiments |
+| Creative Studio | Visual design and editing |
 
 ## ◈ GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=babatilu588&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090014&title_color=8B5CF6&icon_color=06B6D4&text_color=FFFFFF"/>
+<img src="https://github-readme-stats.vercel.app/api?username=babatilu588&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090516&title_color=A855F7&icon_color=06D6F0&text_color=FFFFFF" width="95%"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=babatilu588&layout=compact&theme=tokyonight&hide_border=true&bg_color=090014&title_color=8B5CF6&text_color=FFFFFF"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=babatilu588&theme=tokyonight&hide_border=true&background=090014&ring=8B5CF6&fire=06B6D4" width="90%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=babatilu588&layout=compact&theme=tokyonight&hide_border=true&bg_color=090516&title_color=A855F7&text_color=FFFFFF"/>
 
 </div>
 
----
-
 ## ◈ CURRENTLY EXPLORING
 
-- Modern Web Development
-- Python Projects
-- Creative UI/UX
-- Interactive Websites
-- Automation & Technology
+- Modern web development
+- Python programming
+- Interactive UI/UX
+- Creative digital experiences
+- Automation
 
 ---
 
 <div align="center">
 
-### ✦ LET'S CREATE SOMETHING DIFFERENT ✦
+### ✦ LET'S BUILD SOMETHING DIFFERENT ✦
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/babatilu588)
+[![GitHub](https://img.shields.io/badge/GitHub-Babatilu588-181717?style=for-the-badge&logo=github)](https://github.com/babatilu588)
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:581C87,100:090014&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06D6F0,50:581C87,100:090014&height=120&section=footer" width="100%"/>
 
 </div>
